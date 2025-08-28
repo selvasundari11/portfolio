@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S. Selvasundari - Portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Tahoma, sans-serif;
+      }
+      body {
+        line-height: 1.6;
+        color: black;
+        background: #f5f7fa;
+      }
+      header {
+        text-align: center;
+        padding: 2rem 1rem;
+        background: linear-gradient(120deg, #007069, #00a8b5);
+        color: white;
+      }
+      header h1 {
+        font-size: 2.5rem;
+      }
+      header p {
+        margin-top: 0.5rem;
+        font-size: 1.1rem;
+      }
+
+      nav {
+        display: flex;
+        justify-content: center;
+        background: #fff;
+        padding: 0.75rem;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        position: sticky;
+        top: 0;
+      }
+      nav a {
+        margin: 0 1rem;
+        text-decoration: none;
+        color: #007069;
+        font-weight: 500;
+        font-size: 20px;
+      }
+      nav a:hover {
+        color: #00a8b5;
+        border-bottom: 2px solid #00a8b5;
+        padding-bottom: 0.25rem;
+      }
+      section {
+        padding: 3rem 1rem;
+        max-width: 900px;
+        margin: auto;
+        font-size: 17px;
+      }
+      section h2 {
+        margin-bottom: 1rem;
+        border-left: 4px solid #00a8b5;
+        padding-left: 0.5rem;
+      }
+      section p {
+        margin-bottom: 1rem;
+      }
+
+      .one {
+        list-style: none;
+        margin: 1rem 0;
+        padding-left: 1rem;
+        border-left: 3px solid #00a8b5;
+      }
+      .one li {
+        margin-bottom: 1rem;
+        padding-left: 0.5rem;
+      }
+
+      .skills {
+        display: inline-block;
+        background: #007069;
+        color: white;
+        padding: 0.4rem 0.75rem;
+        margin: 0.3rem;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        transition: background 0.3s;
+      }
+
+      .project-link {
+        display: inline-block;
+        margin-top: 0.7rem;
+        background: #007069;
+        color: white;
+        padding: 0.5rem 1rem;
+        text-decoration: none;
+        border-radius: 5px;
+        transition: background 0.3s;
+      }
+      .project-link:hover {
+        background: #00a8b5;
+      }
+
+      .contact-table {
+        width: 100%;
+        border-collapse: collapse;
+        border: none;
+      }
+      .contact-table th,
+      .contact-table td {
+        border: 1px solid white;
+        padding: 0.75rem;
+        text-align: left;
+      }
+      .contact-table th {
+        background: #f0f0f0;
+        width: 35%;
+        color: black;
+      }
+
+      footer {
+        text-align: center;
+        padding: 1rem;
+        background: #007069;
+        color: white;
+        margin-top: 2rem;
+      }
+
+      @media (max-width: 768px) {
+        header h1 {
+          font-size: 2rem;
+        }
+        nav {
+          flex-wrap: wrap;
+        }
+        nav a {
+          margin: 0.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>S. Selvasundari</h1>
+      <p>Web Developer</p>
+    </header>
+
+    <nav>
+      <a href="#about" class="active">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Dynamic tech professional specializing in web development, database
+        integration, and project deployment. Passionate about building
+        user-friendly solutions and driving innovation in challenging
+        environments.
+      </p>
+      <ul class="one">
+        <li>
+          <b>B.E. Electronics & Communication Engineering</b> — V.R.S
+          Engineering College, Anna University
+        </li>
+        <li><b>HSC</b> — Sri Sarada Vidhayalaya Hr. Sec. School, Ulunderpet</li>
+        <li><b>SSLC</b> — St. Paul Matric School, Mangalampet</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <span class="skills">HTML/CSS</span>
+      <span class="skills">Dot Net</span>
+      <span class="skills">Python</span>
+      <span class="skills">SQL</span>
+    </section>
+
+    <section id="projects">
+      <h2>Project</h2>
+      <b>Registration Web App</b>
+      <p>
+        Developed full-feature registration system with Django, MySQL & MS SQL.
+        Includes user authentication, profile, CRUD for admin, and email
+        confirmations. Deployed on PythonAnywhere.<br />
+        <a
+          class="project-link"
+          href="http://selvasundari.pythonanywhere.com/"
+          target="_blank"
+          >View Project</a
+        >
+      </p>
+
+      <h3>Training</h3>
+
+      <p>
+        6 Months at Alessa Company, Kuwait: Django project development,
+        deployment, database integration.
+      </p>
+
+      <h3>Technologies Used</h3>
+      <span class="skills">Django</span>
+      <span class="skills">Python</span>
+      <span class="skills">MySQL</span>
+      <span class="skills">MS SQL</span>
+      <span class="skills">Visual Studio</span>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="one">
+        <li>
+          <b>Software Trainee</b> - Origin Wave Techsoft Pvt. Limited,
+          Chennai<br />
+          <span style="font-size: 1em; color: #007069"
+            >Sep 2014 to Dec 2016</span
+          ><br />
+          Created web forms, developed login/management pages, and built
+          newsletters for a finance site.
+        </li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact & Personal Profile</h2>
+      <table class="contact-table">
+        <tr>
+          <th>Date of Birth</th>
+          <td>6th April 1991</td>
+        </tr>
+        <tr>
+          <th>Gender</th>
+          <td>Female</td>
+        </tr>
+        <tr>
+          <th>Father's Name</th>
+          <td>Sekar</td>
+        </tr>
+        <tr>
+          <th>Languages Known</th>
+          <td>English, Tamil</td>
+        </tr>
+        <tr>
+          <th>Nationality</th>
+          <td>Indian</td>
+        </tr>
+        <tr>
+          <th>Address</th>
+          <td>
+            Achankuttam<br />
+            Thenkasi,Tamil Nadu.
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <footer>© 2025 S. Selvasundari / All Rights Reserved</footer>
+  </body>
+</html>
